@@ -1,0 +1,91 @@
+.b1 {
+  width: 80%;
+  margin: auto;
+  padding: 20px;
+}
+
+.b2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.b3 {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  border: 1px solid #444;
+  border-radius: 4px;
+  transition: border-color 0.4s ease, transform 0.3s ease;
+}
+
+/* Hover zoom for search input */
+.b3:focus {
+  border-color: #4287f5;
+  transform: scale(1.02);
+}
+
+.b4 {
+  border: 1px solid #444;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 30px;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+/* Hover zoom effect */
+.b4:hover {
+  transform: scale(1.03);
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+}
+
+.b5,
+.b6 {
+  padding: 8px 12px;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+  margin-right: 10px;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+/* Add Questions Button hover animation */
+.b5 {
+  background-color: #4287f5;
+  color: white;
+}
+
+.b5:hover {
+  opacity: 0.9;
+  transform: scale(1.07);
+}
+
+/* Publish Button hover animation */
+.b6 {
+  background-color: green;
+  color: white;
+}
+
+.b6:hover {
+  opacity: 0.9;
+  transform: scale(1.07);
+}
+.exam-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 cards per row */
+  gap: 18px;
+}
+
+.b4 {
+  border: 1px solid #444;
+  padding: 15px;
+  border-radius: 4px;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  background: #fff;
+  min-height: 150px;
+}
+
+/* Hover zoom effect */
+.b4:hover {
+  transform: scale(1.04);
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.25);
+}

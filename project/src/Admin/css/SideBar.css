@@ -1,0 +1,52 @@
+.a3 {
+  display: flex;
+  height: 100vh;
+  background: #f4f4f9; /* light background for rest of page */
+}
+
+.a1 {
+  width: 240px;
+  background: #1e1e2f;
+  padding-top: 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 2px 0 8px rgba(0,0,0,0.25);
+}
+
+.a4 {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid white;
+  margin-bottom: 25px;
+}
+
+.a2 {
+  list-style: none;
+  padding: 0;
+  width: 100%;
+}
+
+.a2 li {
+  color: white;
+  padding: 14px 8px;
+  font-size: 16px;
+  margin: 6px 18px;
+  text-align: center;
+  border-radius: 8px;
+  font-family: Arial, sans-serif;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.a2 li:hover {
+  background: #4c4cff;
+}
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}

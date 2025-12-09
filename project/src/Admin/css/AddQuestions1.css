@@ -1,0 +1,83 @@
+/* Page wrapper */
+.q-wrapper {
+  width: 75%;
+  margin: auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* Form styling */
+.q-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  border: 1px solid #bbb;
+  padding: 18px;
+  border-radius: 6px;
+  background: #f9f9f9;
+  transition: transform 0.3s ease;
+}
+
+/* Form hover slight lift */
+.q-form:hover {
+  transform: scale(1.02);
+}
+
+/* Inputs, textarea, select */
+.q-form input,
+.q-form select,
+.q-form textarea {
+  padding: 10px;
+  border: 1px solid #666;
+  border-radius: 4px;
+  outline: none;
+  font-size: 14px;
+}
+
+.q-form textarea {
+  height: 80px;
+  resize: none;
+}
+
+/* Submit button styling */
+.q-form button {
+  background: #4a7aff;
+  color: white;
+  padding: 10px;
+  font-size: 15px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: transform 0.3s, background 0.3s;
+}
+
+.q-form button:hover {
+  background: #2e5ae6;
+  transform: scale(1.05);
+}
+
+/* Existing questions section */
+.q-list {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 per row */
+  gap: 12px;
+}
+
+/* Question cards */
+.q-card {
+  border: 1px solid black;
+  padding: 12px;
+  border-radius: 5px;
+  background: #fff;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .q-list {
+    grid-template-columns: 1fr;
+  }
+}

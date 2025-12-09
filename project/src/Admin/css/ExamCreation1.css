@@ -1,0 +1,61 @@
+.exam-create-container {
+  width: 420px;
+  margin: 80px auto;
+  padding: 25px;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.exam-create-container h2 {
+  margin-bottom: 18px;
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
+}
+
+.exam-create-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.exam-create-container input,
+.exam-create-container textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #bbb;
+  font-size: 15px;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+.exam-create-container input:focus,
+.exam-create-container textarea:focus {
+  border-color: #4b7bec;
+  box-shadow: 0px 0px 6px rgba(75, 123, 236, 0.4);
+}
+
+.exam-create-container textarea {
+  min-height: 90px;
+  resize: none;
+}
+
+.exam-create-container button {
+  background: #4b7bec;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.exam-create-container button:hover {
+  background: #3867d6;
+  transform: scale(1.03);
+}
